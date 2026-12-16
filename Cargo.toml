@@ -1,0 +1,24 @@
+[package]
+name = "blectl"
+version = "0.1.0"
+edition = "2024"
+description = "A lightweight Bluetooth Low Energy CLI"
+license = "MIT"
+repository = "https://github.com/korest/blectl"
+publish = false
+
+[features]
+default = []
+test-backend = ["tokio/test-util"]
+
+[dependencies]
+btleplug = "=0.13.6"
+clap = { version = "4.6", default-features = false, features = ["std", "help", "usage", "error-context"] }
+comfy-table = { version = "8.0", default-features = false }
+tokio = { version = "1", features = ["rt", "time", "macros", "signal", "sync"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util"] }
+
+[lints.rust]
+unsafe_code = "forbid"

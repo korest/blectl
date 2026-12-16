@@ -1,0 +1,9 @@
+#!/bin/sh
+# Run the actual CLI with only the simulated lamps available.
+set -eu
+cd "$(dirname "$0")/.."
+if [ "$#" -eq 0 ]; then
+    set -- connect
+fi
+exec cargo run --quiet --locked --features test-backend --target-dir target/test-backend \
+    -- "$@" --test-scenario bench

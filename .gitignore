@@ -1,0 +1,41 @@
+# Cargo builds
+target/
+*.rs.bk
+
+# Local dependency preparation and tooling state
+/.deps/
+/.omx/
+*.orig
+*.rej
+__pycache__/
+*.pyc
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+.cargo/credentials
+.cargo/credentials.toml
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Bluetooth captures and logs may contain device data
+/captures/
+*.log
+*.pcap
+*.pcapng
+*.btsnoop
+*.pklg
+
+# OS and editor files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
