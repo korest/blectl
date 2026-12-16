@@ -52,6 +52,6 @@ see its battery level. This simulator never accesses Bluetooth.
 
 [Device examples](examples/README.md) · [Command guide](docs/commands.md) · [Report a problem](docs/commands.md#report-a-problem) · [Tests](tests/README.md)
 
-blectl uses the [MIT license](LICENSE). Its Bluetooth dependency,
-[btleplug](https://crates.io/crates/btleplug/0.13.6), has its own
-[license terms](https://github.com/deviceplug/btleplug/blob/7bfb03d0cfb1c21282ddef55fd2cec6655164be9/LICENSE.md).
+## License
+
+[MIT](LICENSE)
